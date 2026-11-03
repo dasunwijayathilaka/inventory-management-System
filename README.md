@@ -1,89 +1,45 @@
 # Inventory Management System
 
-<!-- PROJECT03_VISUAL_GALLERY_START -->
+<!-- PROJECT03_SHOWCASE_START -->
 
 <div align="center">
 
-### Modern Inventory Operations, Made Simple
+### Project 03 — Visual Showcase
 
-A full-stack inventory platform for managing products, monitoring stock, controlling user access and maintaining auditable inventory movements.
+*Inventory control · administration · stock operations · access management*
 
-<p>
-  <img src="https://img.shields.io/badge/React-Frontend-149eca?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-Type%20Safe-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Express-Backend-333333?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Tests-33%2F33%20Passing-2ea44f?style=flat-square" alt="33 of 33 automated tests passing">
-</p>
+<a href="docs/showcase/01-inventory-overview.png">
+  <img src="docs/showcase/01-inventory-overview.png" alt="Inventory Management System — dashboard, inventory, stock movements and users portfolio collage" width="100%" />
+</a>
+
+<br /><br />
+
+<a href="docs/showcase/02-admin-console.png">
+  <img src="docs/showcase/02-admin-console.png" alt="Admin Console — administration overview, product categories and user roles" width="100%" />
+</a>
+
+<br /><br />
+
+<a href="docs/showcase/03-stock-operations.png">
+  <img src="docs/showcase/03-stock-operations.png" alt="Stock Operations — inventory, stock receipt and movement history" width="100%" />
+</a>
+
+<br /><br />
+
+<a href="docs/showcase/04-access-administration.png">
+  <img src="docs/showcase/04-access-administration.png" alt="Access and Administration — sign in, categories and users" width="100%" />
+</a>
+
+<br />
+
+<sub>These are presentation-style showcase composites based on application screenshots. The original UI captures remain in <code>docs/screenshots/</code>.</sub>
 
 </div>
 
----
+<!-- PROJECT03_SHOWCASE_END -->
 
-### Dashboard Overview
 
-<div align="center">
-  <a href="docs/screenshots/admin/dashboard.png">
-    <img src="docs/screenshots/admin/dashboard.png" alt="Inventory Management System Admin Dashboard" width="940">
-  </a>
-  <p><sub>Inventory insights, stock valuation, low-stock monitoring and recent activity</sub></p>
-</div>
 
-### Desktop Experience
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="docs/screenshots/admin/items.png">
-        <img src="docs/screenshots/admin/items.png" alt="Product Management Interface" width="430">
-      </a>
-      <p><strong>Product Management</strong></p>
-      <sub>Inventory catalogue, search and stock control</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="docs/screenshots/admin/movements.png">
-        <img src="docs/screenshots/admin/movements.png" alt="Stock Movement Audit Trail" width="430">
-      </a>
-      <p><strong>Stock Movement Audit</strong></p>
-      <sub>Traceable inventory transactions and history</sub>
-    </td>
-  </tr>
-</table>
-
-### Responsive Mobile Experience
-
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <a href="docs/screenshots/mobile/dashboard.png">
-        <img src="docs/screenshots/mobile/dashboard.png" alt="Mobile Dashboard" width="245">
-      </a>
-      <p><strong>Dashboard</strong></p>
-    </td>
-    <td width="33%" align="center">
-      <a href="docs/screenshots/mobile/items.png">
-        <img src="docs/screenshots/mobile/items.png" alt="Mobile Product Management" width="245">
-      </a>
-      <p><strong>Inventory</strong></p>
-    </td>
-    <td width="33%" align="center">
-      <a href="docs/screenshots/mobile/movements.png">
-        <img src="docs/screenshots/mobile/movements.png" alt="Mobile Stock Movements" width="245">
-      </a>
-      <p><strong>Movements</strong></p>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <p><strong>Key Capabilities</strong></p>
-  <p>Role-Based Access Control &bull; Inventory Tracking &bull; Stock Audit Trails &bull; Overselling Prevention</p>
-  <sub>Automated QA verified on 2026-11-03. Results reflect the tested revision.</sub>
-</div>
-
----
-
-<!-- PROJECT03_VISUAL_GALLERY_END -->
 
 ## 1. Project Overview
 
@@ -260,25 +216,25 @@ See [docs/known-issues.md](docs/known-issues.md).
 
 Inventory overview with stock valuation, low-stock alerts and recent movements.
 
-![Admin Dashboard](docs/screenshots/admin/dashboard.png)
+[Admin Dashboard](docs/screenshots/admin/dashboard.png)
 
 ### Inventory Management
 
 Product catalogue with search, filters and stock information.
 
-![Inventory Management](docs/screenshots/admin/items.png)
+[Inventory Management](docs/screenshots/admin/items.png)
 
 ### Stock Safety - Overselling Prevention
 
 The application rejects stock issue requests that exceed available inventory.
 
-![Overselling Prevention](docs/screenshots/admin/e2e-oversell-blocked.png)
+[Overselling Prevention](docs/screenshots/admin/e2e-oversell-blocked.png)
 
 ### Role-Based Access
 
 Staff users can view inventory and record permitted stock movements.
 
-![Staff Dashboard](docs/screenshots/staff/dashboard.png)
+[Staff Dashboard](docs/screenshots/staff/dashboard.png)
 
 ### Latest Verified QA - 2026-11-03
 
